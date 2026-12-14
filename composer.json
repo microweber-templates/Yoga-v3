@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/yoga/public"
+        "preview_url": "https://templates.microweber.com/yoga/public",
+        "target-dir": "Yoga"
     },
-    "target-dir": "Yoga"
+    "license": "MIT"
 }
