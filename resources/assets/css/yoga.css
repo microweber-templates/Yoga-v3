@@ -25,21 +25,28 @@ img { max-width: 100%; display: block; }
     top: 0;
     z-index: 20;
     background: #fff;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
 }
 
-.bar .wrap,
 .wrap {
     width: min(var(--wrap), calc(100% - 40px));
     margin: 0 auto;
 }
 
-.bar .wrap {
+.top-strip {
+    height: 51px;
+    background: #000;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
+    padding: 0 20px;
+}
+
+.main-bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
     gap: 20px;
-    min-height: 78px;
+    min-height: 65px;
 }
 
 .phone {
@@ -55,20 +62,37 @@ img { max-width: 100%; display: block; }
     line-height: 1;
 }
 
+.bar .wordmark {
+    font-size: 20px;
+    font-weight: 400;
+    margin-right: auto;
+}
+
 .nav { display: flex; gap: 22px; }
 
-.nav a { font-weight: 500; }
+.bar .nav a { color: var(--pink); font-weight: 500; }
 
 .nav a:hover { color: var(--pink); }
 
 .nav-toggle {
     display: none;
+    width: 25px;
+    height: 25px;
+    margin-left: auto;
+    padding: 0;
     border: 0;
     background: transparent;
-    font: inherit;
-    font-weight: 700;
-    color: var(--pink);
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
     cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--pink);
 }
 
 .hero {
@@ -107,10 +131,10 @@ img { max-width: 100%; display: block; }
 
 .hero h1 {
     margin: 0 auto 12px;
-    max-width: 760px;
-    font-size: clamp(32px, 4vw, 48px);
+    max-width: 1115px;
+    font-size: 64px;
     font-weight: 600;
-    line-height: 1.25;
+    line-height: 1.5;
 }
 
 .hero p { margin: 0; font-size: 20px; }
@@ -234,20 +258,19 @@ button.send {
 .site-footer p { margin: 0; color: #ccc; }
 
 @media (max-width: 860px) {
-    .nav-toggle { display: inline-flex; }
+    .nav-toggle { display: flex; }
+    .nav, .nav a {
+        width: 0;
+        height: 0;
+        min-width: 0;
+        overflow: hidden;
+        padding: 0;
+        margin: 0;
+    }
     .nav {
         display: none;
         position: absolute;
-        top: 78px;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        gap: 12px;
-        padding: 16px 20px 20px;
-        background: #fff;
-        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
     }
-    .nav.open { display: flex; }
+    .hero h1 { font-size: 32px; max-width: 100%; }
     .styles, .teachers, .studio, .classes, .rates, .harmony, .contact-grid { grid-template-columns: 1fr; }
-    .wordmark { font-size: 24px; }
 }

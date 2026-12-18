@@ -10,10 +10,12 @@
 </head>
 <body class="Yoga">
     <header class="bar">
-        <div class="wrap">
+        <div class="top-strip">
             <a class="phone" href="tel:0888888888">0888 888 888</a>
+        </div>
+        <div class="main-bar wrap">
             <a class="wordmark" href="#top">Yoga Studio</a>
-            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
             <nav class="nav" id="site-nav" aria-label="Primary">
                 <a href="#practices">Practices</a>
                 <a href="#teachers">Teachers</a>
