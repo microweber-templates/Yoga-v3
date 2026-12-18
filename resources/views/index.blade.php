@@ -6,11 +6,16 @@
     <title>Yoga Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/yoga.css') }}">
+    <link rel="stylesheet" href="{{ template_asset('css/yoga.css') }}?v=yoga5">
 </head>
 <body class="Yoga">
     <header class="bar">
         <div class="top-strip">
+            <div class="socials">
+                <a class="soc" href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 20 23" width="20" height="23" aria-hidden="true"><path fill="currentColor" d="M12.2 23V12.5h3.2l.5-3.6h-3.7V6.6c0-1 .3-1.7 1.8-1.7H16V1.6C15.7 1.6 14.6 1.5 13.3 1.5c-2.7 0-4.5 1.6-4.5 4.6v2.8H5.5v3.6H8.8V23h3.4z"/></svg></a>
+                <a class="soc" href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 20 23" width="20" height="23" aria-hidden="true"><path fill="currentColor" d="M19 4.4c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.7.4-1.6.8-2.4.9A3.7 3.7 0 0 0 9.6 7c0 .3 0 .6.1.8-3.1-.2-5.8-1.6-7.7-3.9-.3.6-.5 1.2-.5 1.9 0 1.3.7 2.4 1.7 3.1-.6 0-1.2-.2-1.7-.5v.1c0 1.8 1.3 3.3 3 3.6-.3.1-.7.1-1 .1-.3 0-.5 0-.7-.1.5 1.5 1.9 2.6 3.6 2.6A7.5 7.5 0 0 1 1 16.7 10.5 10.5 0 0 0 6.7 18c6.8 0 10.5-5.6 10.5-10.5v-.5c.7-.5 1.3-1.1 1.8-1.8z"/></svg></a>
+                <a class="soc" href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 20 23" width="20" height="23" aria-hidden="true"><path fill="currentColor" d="M2.2 8h3.4v13H2.2V8zM3.9 2C2.6 2 1.6 3 1.6 4.3S2.6 6.6 3.9 6.6 6.2 5.6 6.2 4.3 5.2 2 3.9 2zM8 8h3.3v1.8h.1c.5-.9 1.6-1.9 3.3-1.9 3.5 0 4.2 2.3 4.2 5.3V21H15.5v-6.3c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H8V8z"/></svg></a>
+            </div>
             <a class="phone" href="tel:0888888888">0888 888 888</a>
         </div>
         <div class="main-bar wrap">
@@ -31,14 +36,13 @@
             <div class="hero-copy">
                 <img class="lotus" src="{{ template_asset('img/content/lotos-yoga-logo-full-optmzpng.png') }}" alt="Lotus">
                 <h1>Connect with your body and feel the energy of your mind</h1>
-                <p>138 Khan Asparuh, Sofia</p>
-                <p>Opening: 8:00 - 22:00</p>
+                <p class="hero-meta">138 Khan Asparuh, Sofia Opening: 8:00 - 22:00</p>
             </div>
         </section>
 
         <section class="section" id="practices">
             <div class="wrap">
-                <h2>Yoga styles</h2>
+                <h2 class="h-styles">Yoga styles</h2>
                 <p class="lead">We practice the most common styles of yoga that help achieve peace and harmony within your body and mind</p>
                 <div class="styles">
                     <article>
@@ -75,20 +79,18 @@
             </div>
         </section>
 
-        <section class="section">
-            <div class="wrap harmony">
-                <img src="{{ template_asset('img/content/yoga-group-classjpg.jpg') }}" alt="Group yoga practice">
-                <div>
-                    <h2>Practicing yoga is the best way to be in harmony with yourself and feel good.</h2>
-                    <p>The useful things that yoga teaches you are proper breathing and meditation.</p>
-                    <p>Practicing yoga you will learn how to balance the energy in your body, which will bring you health and good shape.</p>
-                </div>
+        <section class="harmony-band" aria-label="Harmony">
+            <img src="{{ template_asset('img/content/yoga-group-classjpg.jpg') }}" alt="Group yoga practice">
+            <div class="harmony-copy">
+                <h2 class="h-harmony">Practicing yoga is the best way to be in harmony with yourself and feel good.</h2>
+                <p>The useful things that yoga teaches you are proper breathing and meditation.</p>
+                <p>Practicing yoga you will learn how to balance the energy in your body, which will bring you health and good shape.</p>
             </div>
         </section>
 
         <section class="section" id="teachers">
             <div class="wrap">
-                <h2>Meet our teachers</h2>
+                <h2 class="h-teachers">Meet our teachers</h2>
                 <p class="lead">Each of our teachers has at least 5 years of personal yoga practice and 3 years of teaching</p>
                 <div class="teachers">
                     <article>
@@ -112,7 +114,7 @@
 
         <section class="section" id="studio">
             <div class="wrap">
-                <h2>The studio</h2>
+                <h2 class="h-studio">The studio</h2>
                 <p class="lead">Styled and comfortable interiors of our studio are perfectly comfortable for practicing at any time</p>
                 <div class="studio">
                     <img src="{{ template_asset('img/content/ralph-ravi-kayden-3jztlhbpruo-unsplashjpg.jpg') }}" alt="Studio interior">
@@ -124,7 +126,7 @@
 
         <section class="section" id="pricing">
             <div class="wrap">
-                <h2>What are our rates</h2>
+                <h2 class="h-rates">What are our rates</h2>
                 <p class="lead">The price of the trainings includes natural tea and scented candles. One lesson lasts 90 minutes</p>
                 <div class="rates">
                     <article>
@@ -183,6 +185,7 @@
 
     <footer class="site-footer">
         <a class="wordmark" href="#top">Yoga Studio</a>
+        <p class="builder">Microweber is a website builder and content management system of new generation.</p>
         <div class="foot-links">
             <a href="#practices">Practices</a>
             <a href="#teachers">Teachers</a>
