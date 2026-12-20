@@ -555,3 +555,20 @@ button.send {
     .foot-links { justify-content: center; flex-wrap: wrap; }
     .foot-socials { justify-content: center; margin-right: 0; }
 }
+
+/* mw-menu-close */
+.bar:has(#site-nav.open) .nav-toggle { position: relative; }
+.bar:has(#site-nav.open) .nav-toggle span { visibility: hidden; }
+.bar:has(#site-nav.open) .nav-toggle::before {
+    content: "\00d7";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--pink);
+    font-size: 32px;
+    line-height: 1;
+    font-weight: 300;
+    pointer-events: none;
+}
