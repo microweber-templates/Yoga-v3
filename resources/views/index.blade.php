@@ -69,12 +69,12 @@
                     <article>
                         <img src="{{ template_asset('img/content/beautiful-girl-is-engaged-yoga-studio-5jpg.jpg') }}" alt="Grapling Yoga">
                         <h3>Grapling Yoga</h3>
-                        <p>Grapling Vinyasa Yoga students are expected to memorize a sequence and to practice in the same room as others without being led by the teacher.</p>
+                        <p>A dynamic, flowing practice that builds strength and stamina through smooth, continuous transitions between poses.</p>
                     </article>
                     <article>
                         <img src="{{ template_asset('img/content/yoga-group-circlejpg.jpg') }}" alt="Group Yoga">
                         <h3>Group Yoga</h3>
-                        <p>Group Yoga students are expected to memorize a sequence and to practice in the same room as others without being led by the teacher.</p>
+                        <p>Shared classes where you practise alongside others, guided and encouraged by an instructor from start to finish.</p>
                     </article>
                 </div>
             </div>
@@ -133,7 +133,7 @@
                     <article>
                         <h3>Get 1 lesson</h3>
                         <strong><span>€</span>15</strong>
-                        <p>For all our pratcices</p>
+                        <p>For all our practices</p>
                     </article>
                     <article>
                         <h3>Get 8 lessons</h3>
